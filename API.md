@@ -1,0 +1,1 @@
+<hr style="background:#ccc; color:#ccc; height:1px; padding:0; margin:20px 0;">
