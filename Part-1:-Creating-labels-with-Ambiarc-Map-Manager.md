@@ -1,6 +1,6 @@
 _no code required_
 
-Navigate to the [Ambiarc Map Manager](#http://ambiarc.com/webtool/1.0.1/base/index.html?map=NelsonAtkins). For this tutorial, we’ll be using the Nelson-Atkins Museum of Art map. Alternatively, add labels to your map with the map manager link provided to you. 
+Navigate to the [Ambiarc Map Manager](http://ambiarc.com/webtool/1.0.1/base/index.html?map=NelsonAtkins). For this tutorial, we’ll be using the Nelson-Atkins Museum of Art map. Alternatively, add labels to your map with the map manager link provided to you. 
 
 When the tool loads, you’ll see a screen that looks something like this:
 
