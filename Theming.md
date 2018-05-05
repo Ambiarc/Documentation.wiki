@@ -1,10 +1,10 @@
 **Map Colors**<br>
 Maps may be themed with one of our templates or tailored specifically for your project. Map colors are categorized, which include walls, floors, stairs, restrooms, etc.
 
-![Light theme 3D map](http://ambiarc.com/images/map-light-no-ui.jpg)<br>
+![Light theme 3D map](http://ambiarc.com/images/theme_1.png)<br>
 _Example of the “Light” theme template_
 
-![Dark theme 3D map](http://ambiarc.com/images/map-dark-no-ui.jpg)<br>
+![Dark theme 3D map](http://ambiarc.com/images/theme_2.png)<br>
 _Example of the “Dark” theme template_
 
 **Custom Icons**<br>
