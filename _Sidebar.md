@@ -18,7 +18,6 @@
 
 
 **[[Developer Documentation|Developer-Documentation]]**
-* [[Getting Started|Getting-Started]]
 * [[Examples|Examples]]
 * [[API|API]]
     * [[Labels|Labels]]
