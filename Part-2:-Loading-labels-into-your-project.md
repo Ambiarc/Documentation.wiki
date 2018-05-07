@@ -1,4 +1,4 @@
-_Basic coding required: Javascript_
+**Basic coding required: Javascript**
 
 In Part 1, you added labels to your map and exported them to a GeoJSON file. In part 2, you will initialize your map and load up your labels.
 
@@ -19,7 +19,7 @@ Deploy the project onto your localhost. Using the Python Simple Server method, o
 
 ![Tutorial 8](http://ambiarc.com/images/tutorial_8.png)
 
-Navigate to [http://localhost:8000/](http://localhost:8000/) and you’ll see your blank map load up. If you explore it, you won’t find any labels.
+Navigate to [http://localhost:8000/](http://localhost:8000/) and you’ll see your blank map load up. If you explore it, you won’t find any labels. We’ll add those soon.
 
 ![Tutorial 9](http://ambiarc.com/images/tutorial_9.png)
 
