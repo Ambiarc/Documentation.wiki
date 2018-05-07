@@ -12,7 +12,7 @@
 * [[Developer Support|Developer-Support]]
 
 **[[Getting Started Tutorial|Getting-Started-Tutorial]]**
-* [[Part 1: Creating labels with Ambiarc Map Manager|Part-1:-Creating-labels-with-Ambiarc-Map-Manager]]
+* [[Part 1: Creating labels with Ambiarc Web Tool|Part-1:-Creating-labels-with-Ambiarc-Web-Tool]]
 * [[Part 2: Loading labels into your project|Part-2:-Loading-labels-into-your-project]]
 * [[Part 3: Make it interactive|Part-3:-Make-it-interactive]]
 
