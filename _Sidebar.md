@@ -19,7 +19,7 @@
 
 **[[Developer Documentation|Developer-Documentation]]**
 * [[Examples|Examples]]
-* [[API|API]]
+* [[Ambiarc SDK|Ambiarc-SDK]]
     * [[Labels|Labels]]
     * [[Events|Events]]
     * [[Camera and Transitions|Camera-and-Transitions]]
