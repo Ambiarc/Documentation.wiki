@@ -1,12 +1,12 @@
 You will find example projects using Ambiarc on Ambiarc's Github [here](https://github.com/Ambiarc). These include:
 
-## Ambiarc Map Manager
+## Ambiarc Web Tool
 
 [Hosted Project](http://ambiarc.com/webtool/base/index.html) 
 
 [Github link](https://github.com/Ambiarc/Ambiarc-Map-Manager) 
 
-The Ambiarc Map Manager is a web application for managing points of interest and the visual theme of a map.
+The Ambiarc Web Tool is a web application for managing points of interest and the visual theme of a map.
 
 This project illustrates:
 * A custom HTML / Javascript interface created with bootstrap
