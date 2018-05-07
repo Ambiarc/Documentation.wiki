@@ -1,4 +1,4 @@
-_basic coding required: HTML & Javascript_
+**Basic coding required: HTML & Javascript**
 
 In part 2, you set up your Ambiarc project and loaded labels into the scene. In part 3, you will create a simple user interface that interacts with the map. 
 
