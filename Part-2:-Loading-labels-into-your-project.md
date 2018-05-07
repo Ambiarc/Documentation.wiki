@@ -46,7 +46,7 @@ This demonstrates how to access the ambiarc object from a javascript file. The n
 ```javascript
 ambiarc.loadRemoteMapLabels(full + "/tutorial_map_labels.json").then((out) => {});
 ```
-This line is calling the loadRemoMapLabels function from the SDK. The loadRemoMapLabels accepts a URL pointing to a GeoJson file created in the Map Manager, and renders those map labels onto the map. loadRemoMapLabels returns a promise that resolves to a list of map labels that you can reference in your own application.
+This line is calling the loadRemoMapLabels function from the SDK. The loadRemoMapLabels accepts a URL pointing to a GeoJson file created in the Ambiarc Web Tool, and renders those map labels onto the map. loadRemoMapLabels returns a promise that resolves to a list of map labels that you can reference in your own application.
 
 To load your map labels, add them to the root project directory, and replace  "/tutorial_map_labels.json" with your label file. Reload the project, navigate to the upper floor, and you'll see your labels appear!
 
