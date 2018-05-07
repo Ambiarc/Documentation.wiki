@@ -1,4 +1,4 @@
-_no code required_
+_No code required_
 
 Navigate to the [Ambiarc Map Manager](http://ambiarc.com/webtool/1.0.1/base/index.html?map=NelsonAtkins). For this tutorial, we’ll be using the Nelson-Atkins Museum of Art map. Alternatively, add labels to your map with the map manager link provided to you. 
 
@@ -25,13 +25,13 @@ Let’s go ahead and right click to add a label. You should see a default label 
 
 ![Tutorial 4](http://ambiarc.com/images/tutorial_4.png)
 
-You’ll notice a label now appears on the map with a default title and the label has shown up in the Points of Interest tab. Left click on the label (on the map or in the list view). This will focus on your label and reveal its properties.
+You’ll notice a label now appears on the map with a default title and the label has shown up in the Points of Interest tab. Left click on the label (on the map or in the list view). This will focus on that label and reveal its properties.
 
 ![Tutorial 5](http://ambiarc.com/images/tutorial_5.png)
 
-Let’s go ahead and change its name. I placed my label on the American Indian gallery location so I will name mine “American Indian”. It’s a bit small, so let’s increase the font size to 32. You should see the label title and size update automatically. 
+Within this properties view, you’re able to change many of the settings for that particular label, including the name, position, text size, label type, and more. For the sake of this demo, I went ahead and added the Japanese, Chinese, South Asian, and American galleries.
 
-Let’s click “Back to List” and add a few more labels. I went ahead and added the Japanese, Chinese, South Asian, and American galleries to finish off our floor:
+When you’re finished, click “Back to List.” You  may add as many labels as you’d like.
 
 ![Tutorial 6](http://ambiarc.com/images/tutorial_6.png)
 
