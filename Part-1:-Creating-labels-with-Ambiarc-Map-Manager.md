@@ -1,6 +1,6 @@
 **No code required**
 
-Navigate to the [Ambiarc Map Manager](http://ambiarc.com/webtool/1.0.1/base/index.html?map=NelsonAtkins). For this tutorial, we’ll be using the Nelson-Atkins Museum of Art map. Alternatively, add labels to your map with the map manager link provided to you. 
+Navigate to the [Ambiarc Map Manager](http://ambiarc.com/webtool/1.0.1/base/index.html?map=NelsonAtkins). For this tutorial, we’ll be using the Nelson-Atkins Museum of Art map. Alternatively, if we have provided you with a web tool link for your own map, you may also use that for this guide. The steps will be the same. 
 
 When the tool loads, you’ll see a screen that looks something like this:
 
@@ -15,11 +15,11 @@ Let’s go ahead and click on the map to expand floors. You will enter the maps 
 
 ![Tutorial 2](http://ambiarc.com/images/tutorial_2.png)
 
-Scroll to the upper floor and click on it to bring it into focus. You should now see:
+Go to the top floor and click on it to bring it into focus. You should now see:
 
 ![Tutorial 3](http://ambiarc.com/images/tutorial_3.png)
 
-The right mouse button is your friend. Right click anywhere on the map and a dialog will pop up prompting you to select a label, icon, or label + icon. This is how you add new labels to the map or adjust the position of an existing label.
+The right mouse button (or gesture) can be used to create a point of interest anywhere on the map. Right click to create a point and a dialog will pop up prompting you to select a label, icon, or label + icon. This is how you add new points to the map or adjust the position of an existing point.
 
 Let’s go ahead and right click to add a label. You should see a default label that looks like this: 
 
