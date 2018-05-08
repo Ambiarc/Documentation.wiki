@@ -22,7 +22,7 @@ This project illustrates:
 
 <a href="https://github.com/Ambiarc/Real-Time-Visitors" target="_blank"><i class="fas fa-external-link-alt"></i>&nbsp;Github link</a>
 
-This project demonstrates integration of a reelyActive websockets data feed (using [beaver.js](https://github.com/reelyactive/beaver)) into an indoor Ambiarc map. This project maps the Notman House, a technology and startup hub in Montreal, Quebec. The data is real-time and shows active visitors in the building.
+This project demonstrates integration of a reelyActive websockets data feed (using <a href="https://github.com/reelyactive/beaver" target="_blank"><i class="fas fa-external-link-alt"></i>&nbsp;beaver.js</a>) into an indoor Ambiarc map. This project maps the Notman House, a technology and startup hub in Montreal, Quebec. The data is real-time and shows active visitors in the building.
 
 ## Indoor Air Quality
 
