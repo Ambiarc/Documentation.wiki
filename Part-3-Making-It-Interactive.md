@@ -84,3 +84,5 @@ This code will now listen for interaction with map labels and calls adjustMapFoc
 RegisterForEvent is how your application can register for any of the events the Ambiarc SDK supports. It accepts the event as the first parameter and a callback as the second parameter. The callback is usually called back with relevant information regarding the event, in this case the id of the label that was clicked. 
 
 Now our project has two way communication between our user interface and map labels!
+<p>&nbsp;</p>
+<p>&nbsp;</p>
