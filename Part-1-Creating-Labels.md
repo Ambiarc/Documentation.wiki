@@ -1,6 +1,6 @@
 **No code required**
 
-Navigate to the [Ambiarc Web Tool](http://ambiarc.com/webtool/1.0.1/base/index.html?map=NelsonAtkins). For this tutorial, we’ll be using the Nelson-Atkins Museum of Art map. Alternatively, if we have provided you with a web tool link for your own map, you may also use that for this guide. The steps will be the same. 
+Navigate to the <a href="http://ambiarc.com/webtool/1.0.1/base/index.html?map=NelsonAtkins" target="_blank"><i class="fas fa-external-link-alt"></i>&nbsp;Ambiarc Web Tool</a>. For this tutorial, we’ll be using the Nelson-Atkins Museum of Art map. Alternatively, if we have provided you with a web tool link for your own map, you may also use that for this guide. The steps will be the same. 
 
 When the tool loads, you’ll see a screen that looks something like this:
 
