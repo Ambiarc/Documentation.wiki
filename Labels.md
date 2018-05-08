@@ -128,7 +128,10 @@ This method will remove the specified MapLabel. The MapLabel cannot be shown aga
 ## Load Remote MapLabels
 Loads MapLabels from a remote location and renders them on the map. A promise that will resolve to a list of MapLabels is returned with their Ambiarc ID's set for reference.
 
-`loadRemoteMapLabels(URL)`
+`loadRemoteMapLabels(URL, FetchParams)`
 
 #### URL
 The URL must point to a GeoJSON formatted file. 
+
+#### FetchParams
+A set of params that will be passed to [fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch).
