@@ -13,7 +13,7 @@
 
 **[[Getting Started Tutorial|Getting-Started-Tutorial]]**
 * [[Part 1: Creating Labels|Part-1-Creating-Labels]]
-* [[Part 2: Loading Labels|Part-2:-Loading-Labels]]
+* [[Part 2: Loading Labels|Part-2-Loading-Labels]]
 * [[Part 3: Making It Interactive|Part-3:-Making-It-Interactive]]
 
 
