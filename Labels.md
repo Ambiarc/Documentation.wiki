@@ -32,6 +32,8 @@ The MapLabelProperties specifies properties that determine the labels position a
 | partialPath | `Optional` | string | Used to specify the location of the asset. The value should be set according to the asset location type. A URL, Base64 string, or a default icon specifier can be used. |  |
 | fontSize | `Optional` | int | Sets text label font size | Currently only used for text MapLabel
 | label | `Optional` | string | Sets the text value for the MapLabel | Currently only used for text MapLabel |
+| mapLabelID | `Optional` | string | Sets the ID for the label. | Use this if you would like to use your own ID to reference the MapLabel |
+
 
 #### Callback
 The callback will be called the MapLabel has been added. The callback accept one argument being a string the represents the MapLabel's ID and will be needed to make modifications to the MapLabel.
