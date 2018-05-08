@@ -4,11 +4,11 @@ In Part 1, you added labels to your map and exported them to a GeoJSON file. In 
 
 Here’s what you’ll need to get started:
 
-* [The Nelson-Atkins demo project](https://drive.google.com/file/d/1KwmHPqSKB520HB9MhDBQIYO5eLWF8aqY/view?usp=sharing) 
+* <a href="https://drive.google.com/file/d/1KwmHPqSKB520HB9MhDBQIYO5eLWF8aqY/view?usp=sharing" target="_blank"><i class="fas fa-external-link-alt"></i>&nbsp;The Nelson-Atkins demo project</a> 
 * The GeoJson file you exported in Part 1 (or use the file included in demo project)
 * A local test server
   * One of the easiest ways to do this is with Python’s SimpleHTTPServer module  
-  * Follow the instructions for “Running a simple local HTTP server” [here](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/set_up_a_local_testing_server)
+  * Follow the instructions for “Running a simple local HTTP server” <a href="https://developer.mozilla.org/en-US/docs/Learn/Common_questions/set_up_a_local_testing_server" target="_blank"><i class="fas fa-external-link-alt"></i>&nbsp;here</a>
 * A text editor to modify code
 
 Extract your base map project to the directory of your choice. The example project is structured like this:
@@ -19,7 +19,7 @@ Deploy the project onto your localhost. Using the Python Simple Server method, o
 
 ![Tutorial 8](http://ambiarc.com/images/tutorial_8.png)
 
-Navigate to [http://localhost:8000/](http://localhost:8000/) and you’ll see your blank map load up. If you explore it, you won’t find any labels. We’ll add those soon.
+Navigate to <a href="http://localhost:8000/" target="_blank"><i class="fas fa-external-link-alt"></i>&nbsp;http://localhost:8000/</a> and you’ll see your blank map load up. If you explore it, you won’t find any labels. We’ll add those soon.
 
 ![Tutorial 9](http://ambiarc.com/images/tutorial_9.png)
 
