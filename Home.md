@@ -1,3 +1,12 @@
+### 1.0.153
+* Added method to change a building labels text
+* Fixed a bug that made building labels not expand buildings
+
+
+### Sunday, 29 April 2018 18:23:42 1.0.145
+* Added ability to send in your own Mapabel ID's when creating map labels
+* Added ability to send in fetch options when using `loadRemoteMapLabels`
+
 ### Tuesday, 24 April 2018 18:23:42 1.0.138
 * Fixed collisions issues with IconWithText MapLabels
 
