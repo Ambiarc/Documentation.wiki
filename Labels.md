@@ -1,13 +1,13 @@
 ## Create Map Label
 
-This method will create a MapLabel based on the provided MapLabelType and properties. The callback will return the MapLabel ID so that it can be referenced and accessed for further Ambiarc actions. 
+This method will create a MapLabel based on the provided MapLabelType and properties. The callback will return the MapLabel ID so that it can be referenced and accessed for further Ambiarc actions.
 
 `createMapLabel(MapLabelType, MapLabelProperties, Callback)`
 
 #### MapLabelType
 The Ambiarc SDK provides a convenience object that has available MapLabel types already defined (Ambiarc.mapLabel.x).
 
-| Type | Description | 
+| Type | Description |
 | ---- | ----------- |
 | Icon | A MapLabel with an image and no text element. Icon image asset can be defined through either one of the built-in icons, providing a URL to one, or by sending one as a base64 string. |
 | Text | A MapLabel with text only. No images are available on this type of map label. |
@@ -27,12 +27,13 @@ The MapLabelProperties specifies properties that determine the labels position a
 | height | `Optional` | float | Used to position the MapLabel on the y-axis. By default, the MapLabel will be positioned at ground level of the Level. | Only use if you need the MapLabel to appear at a different height than the floor it is on.
 | showOnCreation | `Required` | bool | If true the MapLabel will instantly appear on creation. Otherwise, the MapLabel will remain in a hidden state. | |
 | showTooltip | `Required` | bool | If true the MapLabel will show the default tooltip when clicked on. |  |
-| tooltipTitle | `Optional` | string | The title of the default tooltip. | Required if showTooltip is set to true 
+| tooltipTitle | `Optional` | string | The title of the default tooltip. | Required if showTooltip is set to true
 | location | `Optional` | string | Determines how Ambiarc will retrieve the Icon asset. `URL` specifies a remote asset, `Default` specifies the use of default assets, `Base64` specifies the asset resource will be provided as a Base64 encoded string  | Further info regarding asset location of the asset within partialPath. |
 | partialPath | `Optional` | string | Used to specify the location of the asset. The value should be set according to the asset location type. A URL, Base64 string, or a default icon specifier can be used. |  |
 | fontSize | `Optional` | int | Sets text label font size | Currently only used for text MapLabel
 | label | `Optional` | string | Sets the text value for the MapLabel | Currently only used for text MapLabel |
 | mapLabelId | `Optional` | string | Sets the ID for the label. | Use this if you would like to use your own ID to reference the MapLabel |
+| outside | `Optional` | bool | Specifies if this Map Label is outside |  |
 
 
 #### Callback
@@ -43,7 +44,7 @@ Default icons will used based on category within MapLabelProperties.
 
 ![](http://ambiarc.com/images/map-icons.jpg)
 
-| Name | Name | Name | 
+| Name | Name | Name |
 | - | - | - |
 | Baggage | Bicycle | Boat |
 | Bus | Camera | Campsite |
@@ -87,6 +88,19 @@ This method will update an existing MapLabel.
 
 __See *Create Map Label* more information on *MapLabelType* and *MapLabelProperties*__
 
+## Smooth Update Map Label Position
+
+This method will update an existing MapLabels latitude and longitude position only with a smooth visual animation.
+
+`SmoothUpdateMapLabelPosition(MapLabelID, Latitude, Longitude, Duration)`
+
+| Field | Required | Type | Description |
+| ----- |:--------:|:----:| ----------- |
+| MapLabelId | `Required` | string | The MapLabelID returned from `createMapLabel`
+| Latitude | `Required` | double | The latitude position of where the Map Label should animate to
+| Longitude | `Required` | double | The longitude position of where the Map Label should animate to
+| Duration | `Required` | double | The duration of the animation between the map labels current point and the supplied latitude and longitude
+
 ## Hide Map Label
 This method will hide a MapLabel without destroying it.
 
@@ -94,8 +108,8 @@ This method will hide a MapLabel without destroying it.
 
 #### Parameters
 
-| Field | Required | Type | Description | 
-| ----- |:--------:|:----:| ----------- | 
+| Field | Required | Type | Description |
+| ----- |:--------:|:----:| ----------- |
 | MapLabelId | `Required` | string | The MapLabelID returned from `createMapLabel`
 | Immediate | `Required` | bool | Indicates weather the MapLabel is hidden without an animation
 
@@ -108,8 +122,8 @@ This method will show a hidden MapLabel.
 
 #### Parameters
 
-| Field | Required | Type | Description | 
-| ----- |:--------:|:----:| ----------- | 
+| Field | Required | Type | Description |
+| ----- |:--------:|:----:| ----------- |
 | MapLabelId | `Required` | string | The MapLabelID returned from `createMapLabel`
 | Immediate | `Required` | bool | Indicates weather the MapLabel is hidden without an animation
 
@@ -121,8 +135,8 @@ This method will remove the specified MapLabel. The MapLabel cannot be shown aga
 
 #### Parameters
 
-| Field | Required | Type | Description | 
-| ----- |:--------:|:----:| ----------- | 
+| Field | Required | Type | Description |
+| ----- |:--------:|:----:| ----------- |
 | MapLabelId | `Required` | string | The MapLabelID returned from `createMapLabel`
 
 ## Load Remote MapLabels
@@ -131,7 +145,7 @@ Loads MapLabels from a remote location and renders them on the map. A promise th
 `loadRemoteMapLabels(URL, FetchParams)`
 
 #### URL
-The URL must point to a GeoJSON formatted file. 
+The URL must point to a GeoJSON formatted file.
 
 #### FetchParams
 A set of params that will be passed to [fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch).

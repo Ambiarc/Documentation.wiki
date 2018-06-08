@@ -18,9 +18,11 @@ The Ambiarc SDK provides a convenience object that has available types already d
 | CameraMotionStarted | The current camera position is starting to shift | Event(string), motionId(int) |
 | CameraMotionCompleted | Current movement of the camera has completed | Event(string), motionId(int) |
 | AmbiarcAppInitialized | The application has initialized | Event(string)|
+| StartedLoadingMap | The map started to load | Event(string)|
+| FinishedLoadingMap | The map completed loading| Event(string)|
 
 #### Callback
-The callback will be called on every occurrence of the specified events. Some events will provide an event item as a parameter to this callback. 
+The callback will be called on every occurrence of the specified events. Some events will provide an event item as a parameter to this callback.
 
 #### Example
 ```

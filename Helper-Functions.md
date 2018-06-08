@@ -13,10 +13,10 @@ This method retrieves a list of floors found within the building that has the ma
 
 #### Parameters
 
-| Field | Required | Type | Description | 
-| ----- |:--------:|:----:| ----------- | 
+| Field | Required | Type | Description |
+| ----- |:--------:|:----:| ----------- |
 | BuildingId | `Required` | string | The ID that specifies the building.
-| Callback | `Required` | function | A callback function that is called with the floors returned. 
+| Callback | `Required` | function | A callback function that is called with the floors returned.
 
 #### Floors
 | Field | Required | Type | Description | Notes |
@@ -31,7 +31,7 @@ This method returns the current buildings currently focused floor if applicable 
 `getCurrentFloor(Callback)`
 
 #### Callback
-The callback will be executed with the current floor as a parameter. 
+The callback will be executed with the current floor as a parameter.
 
 ## Get Map Position At Cursor
 
@@ -39,8 +39,8 @@ This method will return the world position thats under the cursors current posit
 
 `getMapPositionAtCursor(CoordType, Callback)`
 
-| Field | Required | Type | Description | 
-| ----- |:--------:|:----:| ----------- | 
+| Field | Required | Type | Description |
+| ----- |:--------:|:----:| ----------- |
 | CoordType | `Required` | string | Specify the type of coordinates to return to callback. `gps` vs `world` .
 | Callback | `Required` | int | This function will be called with the coordinates.
 
@@ -64,3 +64,18 @@ This method will return the world position thats under the cursors current posit
             tooltipBody: ''
         };
 ```
+
+## Hide Loading Screen
+Hides the loading screen.
+
+`hideLoadingScreen()`
+
+## Set Map Asset Bundle URL
+Sets the base location of the where the map files are located.
+
+`setMapAssetBundleURL(AssetBundleURL)`
+
+## Load Map
+Loads the specified map.
+
+`loadMap(MapName)`
