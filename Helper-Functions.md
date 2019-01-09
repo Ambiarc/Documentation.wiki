@@ -79,3 +79,18 @@ Sets the base location of the where the map files are located.
 Loads the specified map.
 
 `loadMap(MapName)`
+
+
+## Get Canvas Position At World Position
+Get the pixel position of a point on the map.
+
+`getCanvasPositionAtWorldPosition(latitude, longitude, callback)`
+
+
+## Get Canvas Position At World Position Indoor
+Get the pixel position of a point on the map.
+
+`getCanvasPositionAtWorldPositionIndoor(latitude, longitude, buildingID, floorID, callback) `
+
+
+
