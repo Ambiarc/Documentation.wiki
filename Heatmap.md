@@ -29,4 +29,5 @@ This method will destroy the existing heatmap.
 
 ## Add Raindrop
 This method will create a raindrop at the specified point
+
 `addRaindrop(Latitude, Longitude, BuildingID, FloorID, {r: Red(0-1), g: Green(0-1), b: Blue(0-1)}, DurationInSeconds)`
