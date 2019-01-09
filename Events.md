@@ -17,6 +17,18 @@ The Ambiarc SDK provides a convenience object that has available types already d
 | BuildingSelected | A Building was selected | Event(string), BuildingID(string) |
 | CameraMotionStarted | The current camera position is starting to shift | Event(string), motionId(int) |
 | CameraMotionCompleted | Current movement of the camera has completed | Event(string), motionId(int) |
+| CameraRotateStarted | A camera rotate event started | Event(string) |
+| CameraRotateCompleted | A camera rotate event ended | Event(string) |
+| CameraZoomStarted | A camera zoom event started | Event(string) |
+| CameraZoomCompleted | A camera zoom event ended | Event(string) |
+| StartedEnteringOverheadCamera | Entering camera into overhead mode started  | Event(string) |
+| CompletedEnteringOverheadCamera | Entering camera into overhead mode  completed | Event(string) |
+| StartedExitingOverheadCamera | Started exiting camera from overhead mode   | Event(string) |
+| CompletedExitingOverheadCamera | Completed exiting camera from overhead mode  | Event(string) |
+| FocusAndZoomTransitionStarted | Focus and zoom started  | Event(string) |
+| FocusAndZoomTransitionCompleted | Focus and zoom ended  | Event(string) |
+| BuildingExitCompleted | The camera has exited a building | Event(string) |
+| RightMouseDown | Right mouse click on on the map. | Event(string) |
 | AmbiarcAppInitialized | The application has initialized | Event(string)|
 | StartedLoadingMap | The map started to load | Event(string)|
 | FinishedLoadingMap | The map completed loading| Event(string)|
