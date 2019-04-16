@@ -11,7 +11,7 @@
 * [[Platform Support|Platform-Support]]
 * [[Developer Support|Developer-Support]]
 
-**[[Getting Started with Javascript Tutorial|Getting-Started-Tutorial]]**
+**[[Getting Started with Javascript Tutorial|Getting-Started-with-Javascript-Tutorial]]**
 * [[Part 1: Creating Labels|Part-1-Creating-Labels]]
 * [[Part 2: Loading Labels|Part-2-Loading-Labels]]
 * [[Part 3: Making It Interactive|Part-3-Making-It-Interactive]]
