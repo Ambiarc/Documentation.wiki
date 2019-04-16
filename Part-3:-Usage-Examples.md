@@ -4,23 +4,23 @@
 
 #### Demo of Theme Change
 ![Gif of Theme Demo](http://ambiarc.com/images/TutorialImages/ColorDemo.gif)
-`Assets/AmbiarcSDK/Demo/NativeEnvironmentDemos/ColorThemeDemo.unity`
+
 
 #### Demo of Heatmap
 ![Gif of Heatmap Demo](http://ambiarc.com/images/TutorialImages/HeatmapDemo.gif)
-`Assets/AmbiarcSDK/Demo/HeatmapDemo/HeatmapDemo.unity`
+
 
 #### Demo of Navigation
 ![Gif of Navigation Demo](http://ambiarc.com/images/TutorialImages/NavigationDemo.gif)
-`Assets/AmbiarcSDK/Demo/NavigationDemo/NavigationDemo`
+
 
 #### Demo of Map Label
 ![Gif of Map Label Demo](http://ambiarc.com/images/TutorialImages/POIDemo.gif)
-`Assets/AmbiarcSDK/Demo/POIDemo/POIDemo.unity`
+
 
 #### Demo of Smooth Update of Map Label Position
 ![Gif of Smooth Update Demo](http://ambiarc.com/images/TutorialImages/SmoothUpdateDemo.gif)
-`Assets/AmbiarcSDK/Demo/SmoothMapLabelUpdateDemo/SmoothMapLabelUpdateDemo.unity`
+
 
 ### Good to Know
 
