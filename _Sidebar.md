@@ -17,7 +17,7 @@
 * [[Part 3: Making It Interactive|Part-3-Making-It-Interactive]]
 
 
-**[[Javascript Developer Documentation|Developer-Documentation]]**
+**[[Javascript Developer Documentation|Javascript-Developer-Documentation]]**
 * [[Examples|Examples]]
 * [[Ambiarc SDK|Ambiarc-SDK]]
     * [[Labels|Labels]]
