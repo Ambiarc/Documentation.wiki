@@ -11,13 +11,13 @@
 * [[Platform Support|Platform-Support]]
 * [[Developer Support|Developer-Support]]
 
-**[[Getting Started Tutorial|Getting-Started-Tutorial]]**
+**[[Getting Started with Javascript Tutorial|Getting-Started-Tutorial]]**
 * [[Part 1: Creating Labels|Part-1-Creating-Labels]]
 * [[Part 2: Loading Labels|Part-2-Loading-Labels]]
 * [[Part 3: Making It Interactive|Part-3-Making-It-Interactive]]
 
 
-**[[Developer Documentation|Developer-Documentation]]**
+**[[Javascript Developer Documentation|Developer-Documentation]]**
 * [[Examples|Examples]]
 * [[Ambiarc SDK|Ambiarc-SDK]]
     * [[Labels|Labels]]
@@ -26,3 +26,6 @@
     * [[Helper Functions|Helper-Functions]]
     * [[Heatmap|Heatmap]]
     * [[Visuals and Theming|Visuals-and-Theming]]
+
+**[[Getting Started with Javascript Tutorial|Getting-Started-Tutorial]]**
+**[[Javascript Developer Documentation|Developer-Documentation]]**
