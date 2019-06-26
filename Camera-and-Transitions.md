@@ -20,9 +20,9 @@ This method brings the camera to the context of the giving floor.
 
 | Field | Required | Type | Description |
 | ----- |:--------:|:----:| ----------- |
-| BuildingId | `Required` | string | The ID that specifies the building.
-| FloorId | `Required` | string | The ID that specifies the floor.
-| CameraMotionId | `Optional` | string | This value can be used to track when the camera has completed its motion to the MapLabel. Subscribe to `CameraMotionCompleted` to be notified of the completion.
+| BuildingId | `Required` | string | The ID that specifies the building. |
+| FloorId | `Required` | string | The ID that specifies the floor. |
+| CameraMotionId | `Optional` | string | This value can be used to track when the camera has completed its motion to the MapLabel. Subscribe to `CameraMotionCompleted` to be notified of the completion. |
 
 ## Exit Building
 Exits a the current building, if building is selected.
