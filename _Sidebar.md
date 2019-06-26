@@ -24,7 +24,7 @@
     * [[Events|Events]]
     * [[Camera and Transitions|Camera-and-Transitions]]
     * [[Helper Functions|Helper-Functions]]
-    * [[Heatmap|Heatmap]]
+    * [[Data visualization|Heatmap]]
     * [[Visuals and Theming|Visuals-and-Theming]]
 
 **[[Getting Started with Unity Tutorial|Getting-Started-with-Unity-Tutorial]]**
