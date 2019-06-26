@@ -1,21 +1,3 @@
-
-
-     this.UpdateHandicapLevel = function(handicapLevel)
-    UpdateHandicapLevel will force getDirections to use only accessible routes. Valid values are 'Full' and 'None'
-
- 
-
-    this.getCameraRotation = function (callback) 
-    getCameraRotation gets the current absolute rotation of the camera where 0 is north. 
-
- 
-
-    this.setCameraRotation = function (degrees, duration)
-    Sets the current absolute rotation of the camera. Accepts a float value for degrees and float value for duration in seconds. 
-
-
-
-
 ## Get Directions
 getDirections will draw directions between two points on the map. Accepts starting and ending positions and a callback to return a set of turn by turn instructions.
 
@@ -34,16 +16,17 @@ getDirections will draw directions between two points on the map. Accepts starti
 | callback | `Required` | function | This function will be called with the directions.|
 
 ## Clear Directions
-
 clearDirections removes the current rendered onscreen navigation.
- clearDirections() 
 `clearDirections()`
 
-## Destroy Heatmap
-This method will destroy the existing heatmap.
-`destroyHeatmap()`
+## Update Handicap Level 
+UpdateHandicapLevel will force getDirections to use only accessible routes. Valid values are 'Full' and 'None'.
 
-## Add Raindrop
-This method will create a raindrop at the specified point
+`UpdateHandicapLevel(HandicapLevel)`
 
-`addRaindrop(Latitude, Longitude, BuildingID, FloorID, {r: Red(0-1), g: Green(0-1), b: Blue(0-1)}, DurationInSeconds)`
+#### HandicapLevel
+
+| Field | Required | Type | Description | 
+| ----- |:--------:|:----:| ----------- | 
+| Full | `Required` | string| Stairs and Elevators will not be traversed |
+| None | `Required` | string |  All routes can be traversed |
